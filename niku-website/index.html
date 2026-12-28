@@ -1,0 +1,69 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Niku’s Little Universe</title>
+<meta name="claude:search" content="A colorful birthday website for Niku turning 24, with planet-themed pages: voice recordings on a radio, pencil sketches, mehendi photos, little moments and a cake with candles to blow out.">
+<link href="https://fonts.googleapis.com/css2?family=Gochi+Hand&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--plum:#2b1346;--gold:#ffb627;--coral:#ff6f7d;--teal:#138f8a;--lav:#b9a2f2;--cream:#fff4dc;box-sizing:border-box;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
+*{box-sizing:border-box}body{margin:0;background:var(--bg,#2b1346);color:var(--cream);font:400 17px/1.6 Nunito,sans-serif;text-align:center;transition:background .5s;min-height:100vh}
+h1,h2{font-family:"Gochi Hand",cursive;font-weight:400;line-height:1.1;margin:.4em 0}h1{font-size:clamp(2.8rem,11vw,5.5rem);color:var(--gold)}h2{font-size:clamp(2.3rem,8vw,3.6rem)}
+nav{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;padding:14px}
+nav a{color:var(--plum);background:var(--c);text-decoration:none;font-weight:700;font-size:.85rem;border-radius:50%;width:74px;height:74px;display:grid;place-items:center;box-shadow:inset -10px -8px 0 #0003}
+nav a[aria-current]{outline:3px dashed var(--cream);outline-offset:3px}
+main{max-width:900px;margin:auto;padding:10px 18px 50px}section{display:none}section.on{display:block;animation:in .5s}@keyframes in{from{opacity:0;transform:scale(.96)}}
+button{font:700 1rem Nunito,sans-serif;border:0;border-radius:30px;padding:11px 24px;background:var(--gold);color:var(--plum);cursor:pointer}
+.env{width:min(320px,90%);height:200px;margin:24px auto;background:var(--coral);border-radius:10px;position:relative;cursor:pointer;display:block;padding:0}
+.env:before{content:"";position:absolute;inset:0;background:#e8536a;clip-path:polygon(0 0,100% 0,50% 62%)}
+.env span{position:absolute;left:50%;top:55%;translate:-50% -50%;background:var(--gold);width:66px;height:66px;border-radius:50%;display:grid;place-items:center;font-size:2rem}
+.station{display:flex;gap:12px;align-items:center;background:#0004;border:3px solid var(--gold);border-radius:40px 40px 16px 16px;padding:16px;margin:14px auto;max-width:560px;text-align:left}
+.station div{flex:1;min-width:0}.station input{width:100%;accent-color:var(--coral)}
+.wave{display:flex;gap:3px;align-items:end;height:22px}.wave i{width:5px;height:5px;background:var(--lav);border-radius:3px}
+.playing .wave i{animation:w .7s infinite alternate}.wave i:nth-child(2n){animation-delay:.25s!important}.wave i:nth-child(3n){animation-delay:.45s!important}@keyframes w{to{height:22px}}
+.wall{display:flex;flex-wrap:wrap;justify-content:center;gap:26px;margin-top:24px}
+figure{margin:0;background:#fff;color:var(--plum);padding:10px 10px 4px;width:min(250px,44%);position:relative;rotate:-2deg;cursor:zoom-in;box-shadow:0 8px 0 #0004;font:1.25rem "Gochi Hand",cursive}
+figure:nth-child(even){rotate:2.5deg}figure:before{content:"";position:absolute;width:70px;height:22px;background:var(--c,#ffb627);opacity:.85;top:-11px;left:calc(50% - 35px);rotate:-4deg}
+figure img{width:100%;aspect-ratio:3/4;object-fit:cover;display:block}
+dialog{border:0;padding:0;background:none;max-width:95vw;max-height:95vh}dialog::backdrop{background:#150826ee}dialog img{max-width:95vw;max-height:88vh;display:block}
+.cake{margin:30px auto 0;max-width:440px}.candles{display:grid;grid-template-columns:repeat(12,1fr);align-items:end}
+.candles button{background:none;padding:22px 0 0;height:62px;position:relative;border-radius:0}
+.candles button:after{content:"";position:absolute;bottom:0;left:35%;width:30%;height:36px;background:repeating-linear-gradient(45deg,var(--coral) 0 5px,#fff 5px 10px)}
+.candles button:before{content:"";position:absolute;top:4px;left:25%;width:50%;height:20px;background:var(--gold);border-radius:50% 50% 45% 45%;box-shadow:0 0 14px var(--gold);animation:f .4s infinite alternate}
+.candles button.out:before{display:none}@keyframes f{to{scale:.8 1.1}}
+.tier{height:60px;background:var(--lav);border-top:18px solid var(--cream);border-radius:14px 14px 0 0}.tier+.tier{background:var(--coral);height:75px;margin:0 -20px}
+.letter{display:none;background:var(--cream);color:var(--plum);padding:26px;margin:30px auto;max-width:520px;text-align:left;font:1.4rem/1.5 "Gochi Hand",cursive}
+.bit{position:fixed;top:-30px;pointer-events:none;animation:fall linear forwards;z-index:5}@keyframes fall{to{transform:translateY(110vh) rotate(500deg)}}
+.stars{position:fixed;inset:0;pointer-events:none;z-index:-1}.stars i{position:absolute;font-style:normal;color:var(--gold);animation:t 2.4s infinite alternate}@keyframes t{to{opacity:.15}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.bit{display:none}}
+</style></head><body>
+<div class="stars"></div><nav></nav><main>
+<section id="gate"><h1>Niku’s Little Universe</h1><p id="count"></p><button class="env" aria-label="Open the envelope"><span>♡</span></button>
+<div id="hello" hidden><h2>Happy 24th, Niku</h2><p>This little universe is yours. Pick a planet and wander.</p></div></section>
+<section id="voice"><h2>Moonlight Radio</h2><p>Tune in to your own voice.</p><div id="radio"></div></section>
+<section id="sketch"><h2>Forest of Imagination</h2><p>Tap a drawing to see it up close.</p><div class="wall" data-d="art" data-l="skull:Mushroom skull,skull-garden:Skull garden,angel:Blindfolded angel,panda:Panda,elf:Elf,moon-girl:Moon girl"></div></section>
+<section id="mehendi"><h2>Mehendi Garden</h2><p>Flowers that bloom on hands.</p><div class="wall" data-d="photos" data-l="mehendi-1:Fine lines,mehendi-2:Petals,mehendi-3:Crescent moon"></div></section>
+<section id="moments"><h2>Little Moments</h2><div class="wall" data-d="photos" data-l="mirror:Mirror mirror,palm:Niku ♡,note:A note,avatar-3:Cartoon mirror,avatar-2:Sketch mirror,avatar-1:Portrait"></div></section>
+<section id="wish"><h2>Make a wish</h2><p id="left">Tap all 24 candles to blow them out.</p><div class="cake"><div class="candles"></div><div class="tier"></div><div class="tier"></div></div>
+<div class="letter"><p>Dear Niku,</p><p>[EDIT HERE: your birthday message]</p><p>With love,<br>[EDIT HERE: your name]</p></div></section>
+</main><dialog><img alt=""></dialog>
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)],el=(t,p,h='')=>{const e=document.createElement(t);e.innerHTML=h;p.append(e);return e};
+const pages=[['gate','Home','#ffb627','#2b1346'],['voice','Voice','#b9a2f2','#1c2260'],['sketch','Sketches','#7fe0c8','#0e4f55'],['mehendi','Mehendi','#ff9f45','#7a2e1d'],['moments','Moments','#ff8fa3','#8c2453'],['wish','Wish','#fff4dc','#3d1766']];
+pages.forEach(p=>el('a',$('nav'),p[1]).setAttribute('href','#'+p[0]));
+$$('nav a').forEach((a,i)=>a.style.setProperty('--c',pages[i][2]));
+for(let i=0;i<45;i++){const s=el('i',$('.stars'),i%9?'✦':'☾');s.style.cssText=`left:${Math.random()*100}%;top:${Math.random()*100}%;animation-delay:${Math.random()*3}s;font-size:${8+Math.random()*10}px`}
+function rain(c,n=70){for(let i=0;i<n;i++){const b=el('span',document.body,c[i%c.length]);b.className='bit';b.style.cssText=`left:${Math.random()*100}vw;color:hsl(${Math.random()*360} 90% 70%);animation-duration:${3+Math.random()*3}s;animation-delay:${Math.random()}s`;setTimeout(()=>b.remove(),7500)}}
+function route(){const p=pages.find(p=>'#'+p[0]==location.hash)||pages[0];$$('audio').forEach(a=>a.pause());$$('section').forEach(s=>s.classList.toggle('on',s.id==p[0]));document.body.style.setProperty('--bg',p[3]);$$('nav a').forEach(a=>a.hash=='#'+p[0]?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));if(p[0]=='mehendi')rain(['✿','❀'],30);scrollTo(0,0)}
+const day=new Date(2026,11,30);
+function tick(){const t=day-Date.now();if(t<=0){$('#count').textContent='It’s your day!';return}const s=t/1000|0;$('#count').textContent=`${s/86400|0} days, ${s/3600%24|0} hours, ${s/60%60|0} minutes, ${s%60} seconds until 30 December`;setTimeout(tick,1000)}tick();
+$('.env').onclick=e=>{e.currentTarget.hidden=true;e.currentTarget.style.display='none';$('#hello').hidden=false;if(Date.now()>=day)rain(['●','■','✦'],110);else rain(['♡','✦'],35)};
+const titles=['Voice note one','Voice note two','Voice note three','Voice note four','Voice note five']; // EDIT HERE
+const time=s=>isFinite(s)?(s/60|0)+':'+String(s%60|0).padStart(2,'0'):'';
+titles.forEach((n,i)=>{const d=el('div',$('#radio'),`<button aria-label="Play ${n}">▶</button><div><b>${n}</b> <small></small><div class="wave">${'<i></i>'.repeat(18)}</div><input type="range" value="0" max="100" aria-label="Seek"></div><audio preload="metadata" src="audio/voice-${i+1}.mp3"></audio>`);d.className='station';const [b,a,r,sm]=['button','audio','input','small'].map(q=>d.querySelector(q));
+b.onclick=()=>{if(a.paused){$$('audio').forEach(x=>x.pause());a.play()}else a.pause()};
+a.onplay=()=>{d.classList.add('playing');b.textContent='❚❚'};a.onpause=()=>{d.classList.remove('playing');b.textContent='▶'};
+a.onloadedmetadata=()=>sm.textContent=time(a.duration);a.ontimeupdate=()=>r.value=a.currentTime/a.duration*100||0;r.oninput=()=>{if(a.duration)a.currentTime=r.value/100*a.duration}});
+$$('.wall').forEach(w=>w.dataset.l.split(',').forEach((x,i)=>{const [f,n]=x.split(':'),g=el('figure',w,`<img loading="lazy" src="${w.dataset.d}/${f}.jpg" alt="${n}"><figcaption>${n}</figcaption>`);g.tabIndex=0;g.style.setProperty('--c',pages[i%5][2]);g.onclick=()=>{$('dialog img').src=g.querySelector('img').src;$('dialog').showModal()};g.onkeydown=e=>{if(e.key=='Enter')g.click()}}));
+$('dialog').onclick=()=>$('dialog').close();
+let lit=24;for(let i=0;i<24;i++){const c=el('button',$('.candles'));c.setAttribute('aria-label','Candle '+(i+1));c.onclick=()=>{if(c.classList.contains('out'))return;c.classList.add('out');if(--lit)$('#left').textContent=lit+' candles to go';else{$('#left').textContent='Wish made. Happy birthday, Niku!';$('.letter').style.display='block';rain(['✺','✦','●','♡'],130)}}}
+onhashchange=route;route();
+</script></body></html>
